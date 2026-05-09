@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "author": "vBook",
+    "description": ""
+  },
+  "data": [
+    {
+      "name": "Bạch Ngọc sex",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/bachngocsach/plugin.zip",
+      "version": 14,
+    "source":".https://www.htmtshht639.cc:9527/novel ",
+      "icon": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/bachngocsach/icon.png",
+      "description": "Đọc truyện trên trang bachngocsach.cc/reader",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Truyện sexq",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/truyenfull/plugin.zip",
+      "version": 10,
+      "source": "https://www.diyibanzhu.store/",
+      "icon": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/truyenfull/icon.png",
+      "description": "Đọc truyện trên trang Truyện Full",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Truyện 18",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/truyentr/plugin.zip",
+      "version": 6,
+      "source": "https://18mh.net/novel/all",
+      "icon": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/truyentr/icon.png",
+      "description": "Đọc truyện trên trang Truyện TR",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
